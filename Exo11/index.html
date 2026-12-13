@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion des personnes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="persons-card">
+            <iframe
+                id="persons-frame"
+                class="persons-view"
+                src="persons.php"
+                title="Liste des personnes">
+            </iframe>
+
+            <div class="table-footer">
+                <span id="person-count">0 ligne(s)</span>
+                <span>Total point(s)=--</span>
+            </div>
+
+            <nav class="actions" aria-label="Actions sur les personnes">
+                <a class="button json" href="persons.php">Console Tableau</a>
+                <a class="button delete" href="formDelete.php">Supprimer</a>
+                <a class="button update" href="formUpdate.php">Modifier</a>
+                <a class="button add" href="formAdd.php">Ajouter</a>
+            </nav>
+        </section>
+    </main>
+
+    <script>
+        // Compte les lignes affichees dans la page PHP sans modifier ses fichiers.
+        const personsFrame = document.getElementById("persons-frame");
+        const personCount = document.getElementById("person-count");
+
+        personsFrame.addEventListener("load", function () {
+            try {
+                const rows = personsFrame.contentDocument.querySelectorAll("table tr");
+                personCount.textContent = rows.length + " ligne(s)";
+            } catch (error) {
+                personCount.textContent = "Liste des personnes";
+            }
+        });
+    </script>
+</body>
+</html>

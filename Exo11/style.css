@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 66px 16px;
+    background: #ffffff;
+    color: #1f2937;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: min(700px, 100%);
+    margin: 0 auto;
+}
+
+.persons-card {
+    min-height: 276px;
+    padding: 48px 0 12px;
+    border: 1px solid #d8d8d8;
+    background: #ffffff;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.persons-view {
+    display: block;
+    width: 92%;
+    height: 156px;
+    margin: 0 auto;
+    border: 1px solid #c6c6c6;
+    border-radius: 0;
+    background: #ffffff;
+}
+
+.table-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 92%;
+    height: 34px;
+    margin: 0 auto;
+    border: 1px solid #c6c6c6;
+    border-top: 0;
+    padding: 0 8px;
+    color: #222222;
+    font-size: 14px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 6px;
+    width: 92%;
+    margin: 13px auto 0;
+}
+
+.button {
+    display: inline-block;
+    min-width: 82px;
+    padding: 7px 9px;
+    border: 0;
+    border-radius: 2px;
+    color: #ffffff;
+    text-align: center;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.add {
+    background: #16a34a;
+}
+
+.update {
+    background: #1f2937;
+}
+
+.delete {
+    background: #dc2626;
+}
+
+.json {
+    background: #2563eb;
+}
